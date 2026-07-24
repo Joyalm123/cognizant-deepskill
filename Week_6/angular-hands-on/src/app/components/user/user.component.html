@@ -1,0 +1,29 @@
+<div className="container">
+  <h2>Angular Hands-on: Cognizant Associates Directory</h2>
+  
+  <div className="controls">
+    <button (click)="toggleActiveFilter()">
+      {{ showOnlyActive ? 'Show All Associates' : 'Filter Active Only' }}
+    </button>
+  </div>
+
+  <div className="add-form">
+    <input 
+      type="text" 
+      [(ngModel)]="newAssociateName" 
+      placeholder="Enter Associate Name"
+    />
+    <button (click)="addAssociate()">Add Associate</button>
+  </div>
+
+  <ul className="associate-list">
+    <ng-container *ngFor="let item of associates">
+      <li *ngIf="!showOnlyActive || item.active" [class.active-item]="item.active">
+        <strong>{{ item.name }}</strong> - {{ item.role }} 
+        <span className="badge" [ngClass]="item.active ? 'badge-success' : 'badge-inactive'">
+          {{ item.active ? 'ACTIVE' : 'INACTIVE' }}
+        </span>
+      </li>
+    </ng-container>
+  </ul>
+</div>

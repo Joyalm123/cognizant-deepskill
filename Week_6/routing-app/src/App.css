@@ -1,0 +1,41 @@
+.App {
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #282c34;
+  color: white;
+  padding: 10px 30px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar a {
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar a.active {
+  color: #ffffff;
+  border-bottom: 2px solid #61dafb;
+}
+.content {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  text-align: left;
+}
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  background: #f4f4f4;
+}
+.course-list li {
+  margin: 10px 0;
+  font-size: 18px;
+}
